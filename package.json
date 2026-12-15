@@ -1,0 +1,32 @@
+{
+  "name": "hck-103-gc01-ainimulyanir",
+  "version": "1.0.0",
+  "description": "> Tuliskan API Docs kamu di sini\r # P2-Challenge-1 (Server Side)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/H8-FSJS-P2S6/hck-103-GC01-ainimulyanir.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/H8-FSJS-P2S6/hck-103-GC01-ainimulyanir/issues"
+  },
+  "homepage": "https://github.com/H8-FSJS-P2S6/hck-103-GC01-ainimulyanir#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.23.1",
+    "sequelize": "^6.37.8"
+  },
+  "devDependencies": {
+    "sequelize-cli": "^6.6.5"
+  }
+}

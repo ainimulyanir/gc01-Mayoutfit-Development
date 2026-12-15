@@ -1,0 +1,50 @@
+[
+  {
+    "username": "admin_nadia",
+    "email": "nadia.admin@mayoutfit.com",
+    "password": "password123",
+    "role": "admin",
+    "phoneNumber": "081234567801",
+    "address": "Jl. Kemang Raya No. 12, Jakarta Selatan"
+  },
+  {
+    "username": "admin_rizky",
+    "email": "rizky.admin@mayoutfit.com",
+    "password": "password123",
+    "role": "admin",
+    "phoneNumber": "081234567802",
+    "address": "Jl. Dago No. 45, Bandung"
+  },
+  {
+    "username": "staff_clara",
+    "email": "clara.staff@mayoutfit.com",
+    "password": "password123",
+    "role": "staff",
+    "phoneNumber": "081234567803",
+    "address": "Jl. Pondok Indah No. 8, Jakarta Selatan"
+  },
+  {
+    "username": "staff_dimas",
+    "email": "dimas.staff@mayoutfit.com",
+    "password": "password123",
+    "role": "staff",
+    "phoneNumber": "081234567804",
+    "address": "Jl. Riau No. 21, Bandung"
+  },
+  {
+    "username": "member_alya",
+    "email": "alya.member@gmail.com",
+    "password": "password123",
+    "role": "member",
+    "phoneNumber": "081234567805",
+    "address": "Jl. Tebet Barat No. 19, Jakarta Selatan"
+  },
+  {
+    "username": "member_farhan",
+    "email": "farhan.member@gmail.com",
+    "password": "password123",
+    "role": "member",
+    "phoneNumber": "081234567806",
+    "address": "Jl. Buah Batu No. 77, Bandung"
+  }
+]

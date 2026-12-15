@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Mayoutfit Linen Oversized Shirt",
+    "description": "Kemeja linen adem potongan oversized untuk tampilan kasual rapi sehari-hari.",
+    "price": 189000,
+    "stock": 25,
+    "imgUrl": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=600&q=80",
+    "CategoryId": 1,
+    "AuthorId": 1
+  },
+  {
+    "name": "Mayoutfit Ribbed Knit Polo Top",
+    "description": "Atasan rajut halus berkerah polo dengan siluet pas badan yang nyaman dipakai seharian.",
+    "price": 165000,
+    "stock": 30,
+    "imgUrl": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=600&q=80",
+    "CategoryId": 1,
+    "AuthorId": 1
+  },
+  {
+    "name": "Mayoutfit Poplin Puff Sleeve Blouse",
+    "description": "Blouse katun poplin dengan detail lengan puff manis untuk gaya kantor maupun hangout.",
+    "price": 179000,
+    "stock": 20,
+    "imgUrl": "https://images.unsplash.com/photo-1564257631407-4deb1f99d992?auto=format&fit=crop&w=600&q=80",
+    "CategoryId": 1,
+    "AuthorId": 2
+  },
+  {
+    "name": "Mayoutfit Essential Cotton Crop Tee",
+    "description": "Kaos katun combed premium potongan crop yang mudah dipadukan dengan celana highwaist.",
+    "price": 115000,
+    "stock": 45,
+    "imgUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=80",
+    "CategoryId": 1,
+    "AuthorId": 3
+  },
+  {
+    "name": "Mayoutfit Cropped Tweed Jacket",
+    "description": "Jaket tweed cropped bertekstur lembut dengan kancing emas untuk acara semi-formal.",
+    "price": 299000,
+    "stock": 15,
+    "imgUrl": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=600&q=80",
+    "CategoryId": 2,
+    "AuthorId": 1
+  },
+  {
+    "name": "Mayoutfit Relaxed Linen Blazer",
+    "description": "Blazer bahan linen ringan dengan potongan santai untuk layering rapi tanpa gerah.",
+    "price": 315000,
+    "stock": 18,
+    "imgUrl": "https://images.unsplash.com/photo-1548624313-0396c75e4b1a?auto=format&fit=crop&w=600&q=80",
+    "CategoryId": 2,
+    "AuthorId": 2
+  },
+  {
+    "name": "Mayoutfit Soft Cable Knit Cardigan",
+    "description": "Cardigan rajut motif cable yang hangat dan lembut untuk tampilan Korea kasual.",
+    "price": 229000,
+    "stock": 22,
+    "imgUrl": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=600&q=80",
+    "CategoryId": 2,
+    "AuthorId": 3
+  },
+  {
+    "name": "Mayoutfit Washed Denim Overshirt",
+    "description": "Outer denim washed ringan yang cocok dipakai sebagai kemeja maupun jaket kasual.",
+    "price": 259000,
+    "stock": 16,
+    "imgUrl": "https://images.unsplash.com/photo-1551537482-f2075a1d41f2?auto=format&fit=crop&w=600&q=80",
+    "CategoryId": 2,
+    "AuthorId": 4
+  },
+  {
+    "name": "Mayoutfit Highwaist Pleated Trousers",
+    "description": "Celana panjang highwaist dengan lipit depan yang jatuh rapi dan memberi efek jenjang.",
+    "price": 215000,
+    "stock": 30,
+    "imgUrl": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=600&q=80",
+    "CategoryId": 3,
+    "AuthorId": 1
+  },
+  {
+    "name": "Mayoutfit Wide Leg Denim Jeans",
+    "description": "Celana jeans potongan wide leg bahan non-stretch kokoh dengan warna medium blue.",
+    "price": 249000,
+    "stock": 24,
+    "imgUrl": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=600&q=80",
+    "CategoryId": 3,
+    "AuthorId": 2
+  },
+  {
+    "name": "Mayoutfit Satin Bias Cut Midi Skirt",
+    "description": "Rok midi bahan satin jatuh lembut dengan potongan bias cut yang elegan.",
+    "price": 195000,
+    "stock": 20,
+    "imgUrl": "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=600&q=80",
+    "CategoryId": 3,
+    "AuthorId": 3
+  },
+  {
+    "name": "Mayoutfit Tailored Bermuda Shorts",
+    "description": "Celana pendek tailored selutut dengan lipatan rapi untuk gaya smart casual.",
+    "price": 169000,
+    "stock": 28,
+    "imgUrl": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?auto=format&fit=crop&w=600&q=80",
+    "CategoryId": 3,
+    "AuthorId": 4
+  },
+  {
+    "name": "Mayoutfit Satin Midi Slip Dress",
+    "description": "Midi slip dress bahan satin halus dengan siluet elegan untuk pesta atau dinner.",
+    "price": 265000,
+    "stock": 18,
+    "imgUrl": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=600&q=80",
+    "CategoryId": 4,
+    "AuthorId": 1
+  },
+  {
+    "name": "Mayoutfit Floral Tiered Sundress",
+    "description": "Dress katun motif floral dengan potongan tiered flowy yang manis untuk liburan.",
+    "price": 239000,
+    "stock": 21,
+    "imgUrl": "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?auto=format&fit=crop&w=600&q=80",
+    "CategoryId": 4,
+    "AuthorId": 2
+  },
+  {
+    "name": "Mayoutfit Ribbed Knit Bodycon Midi Dress",
+    "description": "Dress rajut elastis model sleeveless yang membentuk siluet rapi dan modern.",
+    "price": 219000,
+    "stock": 19,
+    "imgUrl": "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=600&q=80",
+    "CategoryId": 4,
+    "AuthorId": 3
+  },
+  {
+    "name": "Mayoutfit Linen Shirt Dress",
+    "description": "Shirt dress berbahan linen dengan tali pinggang lepas-pasang untuk tampilan effortless.",
+    "price": 255000,
+    "stock": 17,
+    "imgUrl": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=600&q=80",
+    "CategoryId": 4,
+    "AuthorId": 4
+  },
+  {
+    "name": "Mayoutfit Structured Shoulder Bag",
+    "description": "Shoulder bag minimalis kulit sintetis halus dengan ruang utama lega untuk harian.",
+    "price": 175000,
+    "stock": 20,
+    "imgUrl": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=600&q=80",
+    "CategoryId": 5,
+    "AuthorId": 1
+  },
+  {
+    "name": "Mayoutfit Canvas Everyday Tote Bag",
+    "description": "Tote bag kanvas tebal muat laptop 14 inci dengan saku organizer bagian dalam.",
+    "price": 139000,
+    "stock": 35,
+    "imgUrl": "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=600&q=80",
+    "CategoryId": 5,
+    "AuthorId": 2
+  },
+  {
+    "name": "Mayoutfit Quilted Chain Crossbody Bag",
+    "description": "Tas selempang motif quilted klasik dengan tali rantai kombinasi kulit untuk acara malam.",
+    "price": 199000,
+    "stock": 16,
+    "imgUrl": "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=600&q=80",
+    "CategoryId": 5,
+    "AuthorId": 3
+  },
+  {
+    "name": "Mayoutfit Crescent Hobo Mini Bag",
+    "description": "Mini hobo bag bentuk bulan sabit dengan resleting kokoh untuk tampilan chic minimalis.",
+    "price": 159000,
+    "stock": 25,
+    "imgUrl": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=600&q=80",
+    "CategoryId": 5,
+    "AuthorId": 4
+  }
+]
