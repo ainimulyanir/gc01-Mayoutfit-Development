@@ -1,13 +1,14 @@
-const express = require('express');
-const router = express.Router();
-const { ProductController } = require('../controllers');
+const router = require('express').Router();
+const Controller = require('../controllers/productController');
+const { authorizationProduct, authorizationAdminOnly } = require('../middlewares/authorization');
+const upload = require('../middlewares/multer');
 
-router.get('/', ProductController.list);
-router.get('/add', ProductController.addForm);
-router.post('/add', ProductController.create);
-router.get('/:id', ProductController.detail);
-router.get('/:id/edit', ProductController.editForm);
-router.post('/:id/edit', ProductController.update);
-router.post('/:id/delete', ProductController.delete);
+
+router.post('/', upload.single('image'), Controller.postAddProduct);
+router.get('/', Controller.getAllProducts);
+router.get('/:id', Controller.getProductsById);
+router.put('/:id', authorizationProduct, Controller.updateProductById);
+router.patch('/:id', authorizationProduct, upload.single('image'), Controller.updateProductImage);
+router.delete('/:id', authorizationProduct, authorizationAdminOnly, Controller.deleteProductById);
 
 module.exports = router;

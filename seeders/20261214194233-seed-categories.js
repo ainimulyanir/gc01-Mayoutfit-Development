@@ -3,7 +3,7 @@
 /** @type {import('sequelize-cli').Migration} */
 module.exports = {
   async up (queryInterface, Sequelize) {
-    let data = require("../data/category.json")
+    const data = require("../data/category.json")
     data.forEach(el => {
       delete el.id
       el.createdAt = el.updatedAt = new Date()

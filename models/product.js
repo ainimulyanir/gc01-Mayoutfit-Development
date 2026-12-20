@@ -15,18 +15,73 @@ module.exports = (sequelize, DataTypes) => {
     }
   }
   Product.init({
-    name: DataTypes.STRING,
-    description: DataTypes.TEXT,
-    price: DataTypes.INTEGER,
+    name: {
+      type: DataTypes.STRING,
+      allowNull: false,
+      validate: {
+        notEmpty: {
+          msg: `name is required`
+        },
+        notNull: {
+          msg: `name is required`
+        }
+      }
+    },
+    description: {
+      type: DataTypes.TEXT,
+      allowNull: false,
+      validate: {
+        notEmpty: {
+          msg: `description is required`
+        },
+        notNull: {
+          msg: `description is required`
+        }
+      }
+    },
+    price: {
+      type: DataTypes.INTEGER,
+      allowNull: false,
+      validate: {
+        notEmpty: {
+          msg: `price is required`
+        },
+        notNull: {
+          msg: `price is required`
+        },
+        min: {
+          args: [100_000],
+          msg: `minimum price is 100000`
+        }
+      }
+    },
     stock: DataTypes.INTEGER,
     imgUrl: DataTypes.STRING,
     CategoryId: {
       type: DataTypes.INTEGER,
-      field: 'categoryId'
+      field: 'CategoryId',
+      allowNull: false,
+      validate: {
+        notEmpty: {
+          msg: `CategoryId is required`
+        },
+        notNull: {
+          msg: `CategoryId is required`
+        }
+      }
     },
     AuthorId: {
       type: DataTypes.INTEGER,
-      field: 'authorId'
+      field: 'AuthorId',
+      allowNull: false,
+      validate: {
+        notEmpty: {
+          msg: `AuthorId is required`
+        },
+        notNull: {
+          msg: `AuthorId is required`
+        }
+      }
     }
   }, {
     sequelize,

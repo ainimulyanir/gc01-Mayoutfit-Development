@@ -8,10 +8,10 @@
     "address": "Jl. Kemang Raya No. 12, Jakarta Selatan"
   },
   {
-    "username": "admin_rizky",
-    "email": "rizky.admin@mayoutfit.com",
+    "username": "staff",
+    "email": "staff@mayoutfit.com",
     "password": "password123",
-    "role": "admin",
+    "role": "staff",
     "phoneNumber": "081234567802",
     "address": "Jl. Dago No. 45, Bandung"
   },
@@ -35,7 +35,7 @@
     "username": "member_alya",
     "email": "alya.member@gmail.com",
     "password": "password123",
-    "role": "member",
+    "role": "staff",
     "phoneNumber": "081234567805",
     "address": "Jl. Tebet Barat No. 19, Jakarta Selatan"
   },
@@ -43,7 +43,7 @@
     "username": "member_farhan",
     "email": "farhan.member@gmail.com",
     "password": "password123",
-    "role": "member",
+    "role": "staff",
     "phoneNumber": "081234567806",
     "address": "Jl. Buah Batu No. 77, Bandung"
   }

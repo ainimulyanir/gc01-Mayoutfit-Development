@@ -1,18 +1,12 @@
-var jwt = require('jsonwebtoken');
+const jwt = require('jsonwebtoken')
+const secretKey = process.env.SECRET_KEY || "tidakaman"
 
-function generateJWT(payload) {
-  var token = jwt.sign(payload, 'secret');
 
-  return token
+const signToken = (payload) => {
+  return jwt.sign(payload, secretKey)
 }
 
-function verifyJWT(token) {
-  var payload = jwt.verify(token, 'secret')
-
-  return payload
+const verifyToken = (token) => {
+  return jwt.verify(token, secretKey)
 }
-
-module.exports = {
-  generateJWT,
-  verifyJWT
-}
+module.exports = { signToken, verifyToken }

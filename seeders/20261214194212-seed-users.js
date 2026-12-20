@@ -4,7 +4,7 @@ const { hashPassword } = require('../helpers/bcrypt');
 /** @type {import('sequelize-cli').Migration} */
 module.exports = {
   async up (queryInterface, Sequelize) {
-    let data = require("../data/user.json")
+    const data = require("../data/user.json")
     data.forEach(el => {
       delete el.id
       el.password = hashPassword(el.password)

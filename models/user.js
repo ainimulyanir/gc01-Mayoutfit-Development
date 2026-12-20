@@ -2,6 +2,8 @@
 const {
   Model
 } = require('sequelize');
+const { hashPassword } = require('../helpers/bcrypt');
+
 module.exports = (sequelize, DataTypes) => {
   class User extends Model {
     /**
@@ -13,85 +15,71 @@ module.exports = (sequelize, DataTypes) => {
       User.hasMany(models.Product, { foreignKey: 'AuthorId' });
     }
   }
-  User.init({username: {
-    DataTypes: DataTypes.STRING,
-      allowNull: false,
-      validate: {
-        notNull: {
-          msg: `username is Required`
-        },
-        notEmpty: {
-          msg: `username is Required`
-        }
-      }
+  User.init({
+    username: {
+      type: DataTypes.STRING,
     },
     email: {
-    DataTypes: DataTypes.STRING,
+      type: DataTypes.STRING,
       allowNull: false,
+      unique: {
+        msg: `email already exists`
+      },
       validate: {
         notNull: {
           msg: `email is Required`
         },
         notEmpty: {
           msg: `email is Required`
+        },
+        isEmail:{
+          msg: `email format is invalid`
         }
       }
     },
     password: {
-    DataTypes: DataTypes.STRING,
+      type: DataTypes.STRING,
       allowNull: false,
       validate: {
         notNull: {
-          msg: `passwaord is Required`
+          msg: `password is Required`
         },
         notEmpty: {
           msg: `password is Required`
+        },
+        len: {
+          args: [5, 100],
+          msg: `password min 5 character`
         }
-      },
-      min: {
-        args: 1,
-        msg: `password min 5 character`
       }
     },
     role: {
-    DataTypes: DataTypes.STRING,
+      type: DataTypes.STRING,
       allowNull: false,
-      validate: {
-        notNull: {
-          msg: `role is Required`
-        },
-        notEmpty: {
-          msg: `role is Required`
-        }
-      }
+      defaultValue: 'staff', 
     },
     phoneNumber: {
-    DataTypes: DataTypes.STRING,
-      allowNull: false,
-      validate: {
-        notNull: {
-          msg: `Phone Number is Required`
-        },
-        notEmpty: {
-          msg: `Phone Number is Required`
-        }
-      }
+      type: DataTypes.STRING,
     },
     address: {
-    DataTypes: DataTypes.STRING,
-      allowNull: false,
-      validate: {
-        notNull: {
-          msg: `Address is Required`
-        },
-        notEmpty: {
-          msg: `Address is Required`
-        }
-      }
+      type: DataTypes.STRING,
     }
   }, {
     sequelize,
     modelName: 'User',
+    hooks: {
+      beforeCreate(user) {
+        if(user.password) {
+          user.password = hashPassword(user.password);
+        }
+      },
+
+      beforeUpdate(user) {
+        if(user.changed('password') && user.password) {
+          user.password = hashPassword(user.password);
+        }
+      }
+    } 
   });
   return User;
 };
